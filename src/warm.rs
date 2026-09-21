@@ -1,3 +1,5 @@
+//! Validates startup state and primes handlers that require no arguments.
+
 use std::path::Path;
 use std::time::Instant;
 

@@ -1,3 +1,5 @@
+//! Fuzzes JSON tool-call arguments alongside registry construction.
+
 #![no_main]
 
 use libfuzzer_sys::fuzz_target;

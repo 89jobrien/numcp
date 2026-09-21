@@ -1,3 +1,5 @@
+//! Routes MCP tool discovery and invocation to registered Nushell handlers.
+
 use std::sync::Arc;
 
 use rmcp::{
@@ -18,6 +20,7 @@ pub struct NumcpServer {
 }
 
 impl NumcpServer {
+    /// Creates a server backed by the given registry and executor.
     pub fn new(registry: ToolRegistry, executor: NuExecutor) -> Self {
         Self {
             registry: Arc::new(registry),

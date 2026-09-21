@@ -1,3 +1,5 @@
+//! Serves configured Nushell handlers over MCP stdio or emits shell completions.
+
 use anyhow::{Context, Result};
 use clap::{CommandFactory, Parser, Subcommand};
 

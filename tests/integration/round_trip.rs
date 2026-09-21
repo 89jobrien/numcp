@@ -1,3 +1,5 @@
+//! Verifies tool discovery and invocation over a child process's MCP stdio transport.
+
 /// Full MCP round-trip integration test.
 ///
 /// Spawns `numcp serve` as a child process, connects via rmcp stdio client,

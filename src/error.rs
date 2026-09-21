@@ -1,3 +1,5 @@
+//! Error and result types for configuration, registry, and Nu execution failures.
+
 use thiserror::Error;
 
 #[derive(Debug, Error)]

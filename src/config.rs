@@ -1,3 +1,5 @@
+//! Parses and validates TOML definitions for Nushell-backed MCP tools.
+
 use std::path::{Path, PathBuf};
 
 use indexmap::IndexMap;

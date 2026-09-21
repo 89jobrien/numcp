@@ -1,3 +1,5 @@
+//! Configuration, registry, and optional Nushell runtime APIs for `numcp`.
+
 pub mod config;
 pub mod error;
 pub mod registry;

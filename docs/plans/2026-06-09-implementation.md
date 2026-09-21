@@ -13,7 +13,7 @@ inside a Nu engine (via `nu-mcp`).
 
 ## Architecture
 
-```
+```text
 nu-ai-daemon (MCP client)
   │  stdio transport (rmcp)
   ▼
@@ -26,7 +26,7 @@ numcp serve
 
 ## Module Layout
 
-```
+```text
 src/
   main.rs          — CLI entrypoint (clap: serve subcommand)
   config.rs        — Config structs, TOML parsing, discovery path resolution

@@ -100,7 +100,7 @@ cargo +nightly fuzz run fuzz_mcp_tools_call
 
 ### Layout
 
-```
+```text
 numcp/
 ├── src/
 │   ├── main.rs           # CLI entry point, stdio transport wiring

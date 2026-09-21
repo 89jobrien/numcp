@@ -1,3 +1,5 @@
+//! Resolves configured handlers and builds their MCP tool schemas.
+
 use std::path::{Path, PathBuf};
 
 use indexmap::IndexMap;
@@ -76,10 +78,12 @@ impl ToolRegistry {
         self.tools.get(name)
     }
 
+    /// Returns the number of registered tools.
     pub fn len(&self) -> usize {
         self.tools.len()
     }
 
+    /// Returns `true` when no tools are registered.
     pub fn is_empty(&self) -> bool {
         self.tools.is_empty()
     }

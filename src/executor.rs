@@ -1,3 +1,5 @@
+//! Runs Nushell handlers with JSON input and serializes their output as NUON.
+
 use std::path::Path;
 
 use nu_engine::eval_block;
@@ -80,7 +82,6 @@ fn json_to_nu(v: &Value) -> NuValue {
 ///
 /// Returns the output serialised as a NUON string.
 fn run_nu_script(mut engine_state: EngineState, src: &str, args: Value) -> Result<String> {
-    // Parse
     let (block, delta) = {
         let mut working_set = StateWorkingSet::new(&engine_state);
         let block = parse(&mut working_set, None, src.as_bytes(), false);

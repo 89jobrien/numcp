@@ -1,3 +1,5 @@
+//! Fuzzes TOML parsing and validation for tool configurations.
+
 #![no_main]
 
 use libfuzzer_sys::fuzz_target;

@@ -8,7 +8,7 @@ call local tools during a reasoning loop.
 
 ## Overview
 
-```
+```text
 LLM agent daemon
   │  MCP stdio transport
   ▼
