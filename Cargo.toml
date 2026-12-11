@@ -31,7 +31,7 @@ nu-engine = [
 
 [dependencies]
 # MCP protocol — official Rust SDK
-rmcp = { version = "1", features = ["server", "macros", "client", "transport-child-process"] }
+rmcp = { version = "2", features = ["server", "macros", "client", "transport-child-process"] }
 
 # Nu engine for executing Nu tool handlers (heavy — optional, gated by nu-engine feature)
 nu-mcp = { version = "0.113.1", optional = true }
